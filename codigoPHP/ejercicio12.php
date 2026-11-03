@@ -10,11 +10,34 @@
 
         //POR ACABAR
 
-            echo "<h2>Lista de variables en \$_SERVER<h2>";
+            echo("Variables superglobales con print_r");
 
-            foreach ($_SERVER as $clave => $valor) {
-                echo "\$_SERVER['" .$clave. "']: ". $valor."<br>";
+            foreach ($GLOBALS as $nombre => $contenido) {
+                echo "<h2>$nombre</h2>";
+                echo "<pre>";
+                print_r($contenido);
+                echo "</pre>";
+                echo "<hr>";
             }
+
+            // echo("Variables superglobales con foreach()");
+
+            // foreach($GLOBALS as $nombre => $contenido){
+            //     echo "<ul>";
+
+            //     foreach ($nombre as $clave => $valor) {
+
+            //         if (is_array($valor)) {
+            //             $valor = json_encode($valor);
+            //         }
+            //         echo "<li><strong>{$clave}:</strong> {$valor}</li>";
+            //     }
+
+            //     echo "</ul>";
+
+            // }
+
+            
 
         ?>
     </body>

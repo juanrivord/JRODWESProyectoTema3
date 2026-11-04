@@ -20,9 +20,18 @@
             //Array donde recogemos los mensajes de error
             $aError = [
                 'nombre' => "",
+                'nombreOpcional' => "",
                 'apellido' => "",
+                'apellidoOpcional' => "",
                 'fechaNacimiento' => "",
-                'sueldo' => ""];
+                'fechaNacimientoOpcional' => "",
+                'sueldo' => "",
+                'sueldoOpcional' => "",
+                'genero' => "",
+                'generoOpcional' => "",
+                'telefono' => "",
+                'telefonoOpcional' => ""
+                ];
             //Array donde recogemos la respuestas correctas
             $aRespuesta = [
                 'nombre' => "",

@@ -1,14 +1,28 @@
+<?php
+/**
+ * Ejercicio 24 (Tema 3) - Formulario con validacion que conserva las respuestas.
+ *
+ * Idem 23. Pero las respuestas que habíamos tecleado correctamente aparecerán en el formulario
+ * y no tendremos que volver a teclearlas.
+ *
+ * @author Juan Rivera Ordóñez
+ * @since 15/10/2026
+ * @version Última revisión: 03/12/2026
+ */
+?>
 <!DOCTYPE html>
-<html>
+<html lang="es">
     <head>
         <meta charset="UTF-8">
-        <title></title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ejercicio 24</title>
     </head>
     <body>
 
         <?php
-        require_once '../core/231018libreriaValidacion.php'; 
+        require_once '../core/231018libreriaValidacion.php'; // Libreria de validacion de formularios
 
+        // Zona horaria de la aplicacion: si no es la de Madrid, la establecemos
         if (date_default_timezone_get()!="Europe/Madrid") date_default_timezone_set("Europe/Madrid");
 
         // Falta por probar mas tipos de datos, (float)
@@ -48,8 +62,9 @@
                 // la funcion date devuelve la asignacion de hoy con el formato que le pongamos, con parametro 0 devuelve la fecha mínima aceptada, en este caso
                 // no queremos la fecha mínima, sino un año desde el 1900, ya que estamos validando fechas de nacimiento
                 $aError["fechaNacimiento"] = validacionFormularios::validarFecha($_REQUEST["fechaNacimiento"],date("Y-m-d H:i:s"),"1900-01-01 00:00:00", 1);
-                 $aError['sueldo'] = validacionFormularios::comprobarFloatMonetarioES($_REQUEST["sueldo"], PHP_FLOAT_MAX, 0, 1);
+                $aError['sueldo'] = validacionFormularios::comprobarFloatMonetarioES($_REQUEST["sueldo"], PHP_FLOAT_MAX, 0, 1);
 
+                // Si hay algun mensaje de error, la entrada no es correcta
                 foreach ($aError as $value) {
                     if (!empty($value)) $entradaOK = false;
                 }
@@ -60,6 +75,7 @@
                 $entradaOK = false;
             }
 
+            // Si la entrada es correcta mostramos las respuestas, si no, volvemos a mostrar el formulario
             if ($entradaOK) {
                 //Cargar la variable $aRespuestas y tratamiento de datos OK
                 $aRespuesta["nombre"] = htmlspecialchars($_REQUEST["nombre"]);

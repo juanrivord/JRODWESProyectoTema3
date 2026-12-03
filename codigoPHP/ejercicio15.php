@@ -1,8 +1,21 @@
+<?php
+/**
+ * Ejercicio 15 (Tema 3) - Sueldo semanal con arrays.
+ *
+ * Crear e inicializar un array con el sueldo percibido de lunes a domingo.
+ * Recorrer el array para calcular el sueldo percibido durante la semana.
+ *
+ * @author Juan Rivera Ordóñez
+ * @since 07/10/2026
+ * @version Última revisión: 03/12/2026
+ */
+?>
 <!DOCTYPE html>
-<html>
+<html lang="es">
     <head>
         <meta charset="UTF-8">
-        <title></title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ejercicio 15</title>
     </head>
     <body>
         <?php
@@ -10,7 +23,9 @@
 
         echo("<h2>Array normal</h2>");
         
+        // Array indexado con el sueldo percibido cada dia de la semana
         $aSueldosPercibidos=[25,30,35,20,15,40,50];
+        // Array asociativo con el dia de la semana como clave y el sueldo como valor
         $aSueldosPercibidosAsociativo = [
         "Lunes" => 50,
         "Martes" => 60,
@@ -19,8 +34,8 @@
         "Viernes" => 20,
         "Sabado" => 40,
         "Domingo" => 10];
-        $fSueldoSemanal = 0.0;
-        $fSueldoSemanalNuevo = 0.0;
+        $fSueldoSemanal = 0.0; // Acumulador del sueldo semanal del array indexado
+        $fSueldoSemanalNuevo = 0.0; // Acumulador del sueldo semanal del array asociativo
 
         foreach ($aSueldosPercibidos as $sueldo) {
             $fSueldoSemanal+=$sueldo;

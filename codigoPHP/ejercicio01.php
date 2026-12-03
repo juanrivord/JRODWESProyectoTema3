@@ -1,3 +1,15 @@
+<?php
+/**
+ * Ejercicio 01 (Tema 3) - Tipos de datos basicos.
+ *
+ * 1. Inicializar variables de los distintos tipos de datos básicos(string, int, float, bool) y mostrar
+ * los datos por pantalla (echo, print, printf, print_r, var_dump).
+ *
+ * @author Juan Rivera Ordóñez
+ * @since 30/09/2026
+ * @version Última revisión: 03/12/2026
+ */
+?>
 <!DOCTYPE html>
 <html lang="es">
     <head>
@@ -24,18 +36,12 @@
     </head>
     <body>
         <?php
-        /*
-         * Juan Rivera Ordoñez
-         * 30/09/2026
-         * 1. Inicializar variables de los distintos tipos de datos básicos(string, int, float, bool) y mostrar los datos por pantalla (echo, print, printf, print_r, var_dump).
-        */
-          
 // Variables de cada tipo con una asignacion. Toca acostumbrarse a poner el tipo de dato en minuscula y el nombre de la variable (y que tenga sentido).
         $bRespuesta = true; //b de boolean.
         $iEdad = 26; //i de Integer.
         $fSueldoHora = 15.50; //f de Float.
         $sNombre = "Juan Rivera Ordoñez"; //s de String.
-        $vNull = null;
+        $vNull = null; //v de valor nulo.
 
         echo "<a href='../indexProyectoTema3.php'>⬅ Volver al inicio</a>";
 

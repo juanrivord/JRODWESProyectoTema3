@@ -1,8 +1,20 @@
+<?php
+/**
+ * Ejercicio 10 (Tema 3) - Contenido del fichero en ejecucion.
+ *
+ * Mostrar el contenido del fichero que se está ejecutando.
+ *
+ * @author Juan Rivera Ordóñez
+ * @since 07/10/2026
+ * @version Última revisión: 03/12/2026
+ */
+?>
 <!DOCTYPE html>
-<html>
+<html lang="es">
     <head>
         <meta charset="UTF-8">
-        <title></title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ejercicio 10</title>
     </head>
     <body>
         <?php
